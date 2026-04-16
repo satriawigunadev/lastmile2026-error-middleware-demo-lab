@@ -1,0 +1,13 @@
+{
+  "name": "error-middleware-demo",
+  "version": "1.0.0",
+  "description": "Lab Middleware Error Handling - MongoDB MERN Developer",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "prod": "set NODE_ENV=production&& node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
